@@ -1,0 +1,13 @@
+// Projekt-level build.gradle (Gradle Groovy DSL). Passe Plugin-/Kotlin/AGP-Versionen in Android Studio an, falls nötig.
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
